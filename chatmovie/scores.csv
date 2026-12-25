@@ -1,0 +1,4 @@
+split,model,temperature,seed,style,mismatch,case_id,p10,r10,f1,hit,ndcg,obscure_recall,valid,halluc,offpool,tool_ok,tokens_per_s,wall_s,completion_tokens
+validation,qwen2.5:3b,0.0,0,summary,False,case-01,0.2,0.1,0.13333333333333333,1.0,0.1731866333482261,0.0,1.0,0.0,0.0,1.0,8.92,55.15,394
+validation,qwen2.5:3b,0.0,0,summary,False,case-02,0.1,0.09090909090909091,0.09523809523809525,1.0,0.06943122193677727,,1.0,0.4,0.0,1.0,8.92,128.53,550
+validation,qwen2.5:3b,0.0,0,summary,False,case-03,0.1,0.07142857142857142,0.08333333333333333,1.0,0.06362078819895171,0.0,1.0,0.7,0.0,1.0,8.82,117.52,456
